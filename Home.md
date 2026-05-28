@@ -8,3 +8,6 @@
 
 ## Different unification time settings + spectators on/off
 <img alt="7GeV_unification_time" src="https://github.com/user-attachments/assets/7e99be15-c6ed-43d6-94dc-7cf37a532529" />
+<img alt="7GeV_netprotons_unification_time" src="https://github.com/user-attachments/assets/56c057ee-7708-4461-869d-b9fc8ded12db" />
+<img alt="62GeV_unification_time" src="https://github.com/user-attachments/assets/e1848792-a5ea-4e97-a722-b75b5ad396ae" />
+<img alt="62GeV_netprotons_unification_time" src="https://github.com/user-attachments/assets/0ea77216-66b0-4e32-a387-5510ad8f5d36" />
